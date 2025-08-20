@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{BBF8AA19-3747-9613-6A5C-0F5811D2B121}") = "3d runner", "Assembly-UnityScript.unityproj", "{DE26ACEF-B61D-3D51-BB13-2DBDBABB006F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3d runner", "Assembly-CSharp.csproj", "{DA614639-F575-677B-E49E-C94547FB573C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE26ACEF-B61D-3D51-BB13-2DBDBABB006F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE26ACEF-B61D-3D51-BB13-2DBDBABB006F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE26ACEF-B61D-3D51-BB13-2DBDBABB006F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE26ACEF-B61D-3D51-BB13-2DBDBABB006F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA614639-F575-677B-E49E-C94547FB573C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA614639-F575-677B-E49E-C94547FB573C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA614639-F575-677B-E49E-C94547FB573C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA614639-F575-677B-E49E-C94547FB573C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+	EndGlobalSection
+EndGlobal
